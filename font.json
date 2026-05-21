@@ -1,0 +1,11 @@
+{
+  "id": "jetbrainsmono",
+  "name": "JetBrainsMono-Regular",
+  "author": "You",
+  "fonts": [
+    {
+      "name": "Regular",
+      "url": "https://raw.githubusercontent.com/Alextheplayer919/REPO/main/JetBrainsMono-Regular.ttf"
+    }
+  ]
+}
